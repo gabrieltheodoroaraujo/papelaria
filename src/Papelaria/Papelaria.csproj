@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>Papelaria</RootNamespace>
+    <AssemblyName>Papelaria</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Driver oficial do MySQL para .NET (restaurado automaticamente pelo NuGet) -->
+    <PackageReference Include="MySql.Data" Version="8.4.0" />
+  </ItemGroup>
+
+</Project>
