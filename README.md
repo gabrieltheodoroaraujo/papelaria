@@ -155,12 +155,3 @@ Papelaria/
 | Estoque | Relatório de vendas |
 |---|---|
 | ![Estoque](screenshots/05_estoque.png) | ![Relatório](screenshots/06_relatorio.png) |
-
----
-
-## Se der algum problema
-
-- **Não conecta no MySQL:** confira se o serviço **MySQL80** está ligado (Win + R → `services.msc`).
-- **Erro de usuário ou senha do MySQL:** a senha no `ConexaoBD.cs` está diferente da senha do Workbench.
-- **"O banco papelaria não existe":** falta rodar o `database/papelaria.sql`.
-- **Erro com o MySql.Data:** clique com o botão direito na solução e escolha **Restaurar Pacotes NuGet**.
